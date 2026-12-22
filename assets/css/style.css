@@ -170,7 +170,7 @@ section { padding-block: 88px; }
   padding: 20px 20px 20px 0;
   border-right: 1px solid var(--rule-2);
 }
-.facts__item:last-child { border-right: 0; }
+.facts__item:last-child { border-right: 0; padding-right: 0; }
 .facts__item:not(:first-child) { padding-left: 20px; }
 .facts__label {
   font-size: 10px;
@@ -296,6 +296,7 @@ section { padding-block: 88px; }
   letter-spacing: .08em;
   margin: 0 0 10px;
 }
+@media (max-width: 380px) { .affil__name { font-size: 5.2vw; } }
 .affil__text { font-size: 13px; color: var(--ink-2); margin: 0; line-height: 1.9; }
 .logo-slot {
   background: var(--surface);
