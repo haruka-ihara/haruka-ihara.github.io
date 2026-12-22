@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ご支援について｜伊原遥香 公式ページ</title>
 <meta name="description" content="フリースタイルスキー・モーグル選手 伊原遥香へのご支援について。ご支援の形、コースの内容、社名・ロゴを掲出できる場面と掲出できない場面をご案内しています。">
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="index, follow">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="ご支援について｜伊原遥香 公式ページ">
@@ -392,7 +392,16 @@
           どのようなことでもお気軽にお問い合わせください。
         </p>
         
-        <p class="contact__to">お問い合わせ先のメールアドレスは、ただいま準備中です。もうしばらくお待ちください。</p>
+        <p class="contact__to"><a id="contact-mail" data-u="jthy_ihara" data-d="rice.ocn.ne.jp">jthy_ihara［at］rice.ocn.ne.jp</a><noscript><br><span class="contact__hint">（［at］を半角の @ に置き換えてお送りください）</span></noscript></p>
+        <script>
+          (function () {
+            var link = document.getElementById('contact-mail');
+            if (!link) return;
+            var address = link.getAttribute('data-u') + String.fromCharCode(64) + link.getAttribute('data-d');
+            link.href = 'mailto:' + address;
+            link.textContent = address;
+          })();
+        </script>
       </div>
     </div>
   </section>
